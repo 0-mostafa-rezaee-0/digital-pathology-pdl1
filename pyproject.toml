@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdl1score"
+version = "0.1.0"
+description = "PD-L1 scoring (TPS, CPS, immune-cell area) from labelled cells, with counting uncertainty"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11"]
+
+[project.optional-dependencies]
+# Needed only to rebuild the results from the public image datasets.
+experiments = ["pandas>=2.1", "tifffile>=2023.7", "imagecodecs>=2023.3", "pillow>=10", "remotezip>=0.12", "matplotlib>=3.8", "torch>=2.2"]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+pdl1score = "pdl1score.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

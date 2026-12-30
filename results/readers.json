@@ -1,0 +1,484 @@
+{
+ "radius_um": 10,
+ "reader_pairs": {
+  "P1-P2": {
+   "patients": 12,
+   "f1_negative": 0.563,
+   "f1_positive": 0.629,
+   "f1_non_tumour": 0.71,
+   "mean_f1": 0.634,
+   "mean_abs_tps_difference": 12.7,
+   "max_abs_tps_difference": 34.7,
+   "same_category": 9,
+   "kappa": 0.56
+  },
+  "P1-P3": {
+   "patients": 12,
+   "f1_negative": 0.52,
+   "f1_positive": 0.608,
+   "f1_non_tumour": 0.63,
+   "mean_f1": 0.586,
+   "mean_abs_tps_difference": 11.5,
+   "max_abs_tps_difference": 34.0,
+   "same_category": 10,
+   "kappa": 0.7
+  },
+  "P2-P3": {
+   "patients": 12,
+   "f1_negative": 0.687,
+   "f1_positive": 0.697,
+   "f1_non_tumour": 0.728,
+   "mean_f1": 0.704,
+   "mean_abs_tps_difference": 9.1,
+   "max_abs_tps_difference": 24.3,
+   "same_category": 9,
+   "kappa": 0.58
+  },
+  "P4-P5": {
+   "patients": 9,
+   "f1_negative": 0.812,
+   "f1_positive": 0.78,
+   "f1_non_tumour": 0.766,
+   "mean_f1": 0.786,
+   "mean_abs_tps_difference": 5.5,
+   "max_abs_tps_difference": 11.2,
+   "same_category": 8,
+   "kappa": 0.79
+  },
+  "P4-P6": {
+   "patients": 9,
+   "f1_negative": 0.745,
+   "f1_positive": 0.718,
+   "f1_non_tumour": 0.683,
+   "mean_f1": 0.715,
+   "mean_abs_tps_difference": 4.2,
+   "max_abs_tps_difference": 10.3,
+   "same_category": 7,
+   "kappa": 0.63
+  },
+  "P5-P6": {
+   "patients": 9,
+   "f1_negative": 0.734,
+   "f1_positive": 0.748,
+   "f1_non_tumour": 0.733,
+   "mean_f1": 0.738,
+   "mean_abs_tps_difference": 2.3,
+   "max_abs_tps_difference": 11.3,
+   "same_category": 8,
+   "kappa": 0.82
+  }
+ },
+ "authors_model_vs_reader": {
+  "P1": {
+   "patients": 12,
+   "f1_negative": 0.519,
+   "f1_positive": 0.454,
+   "f1_non_tumour": 0.652,
+   "mean_f1": 0.542,
+   "mean_abs_tps_difference": 17.3,
+   "max_abs_tps_difference": 54.2,
+   "same_category": 9,
+   "kappa": 0.56
+  },
+  "P2": {
+   "patients": 12,
+   "f1_negative": 0.723,
+   "f1_positive": 0.576,
+   "f1_non_tumour": 0.779,
+   "mean_f1": 0.692,
+   "mean_abs_tps_difference": 12.9,
+   "max_abs_tps_difference": 29.4,
+   "same_category": 8,
+   "kappa": 0.45
+  },
+  "P3": {
+   "patients": 12,
+   "f1_negative": 0.638,
+   "f1_positive": 0.519,
+   "f1_non_tumour": 0.653,
+   "mean_f1": 0.603,
+   "mean_abs_tps_difference": 19.2,
+   "max_abs_tps_difference": 49.5,
+   "same_category": 9,
+   "kappa": 0.58
+  },
+  "P4": {
+   "patients": 9,
+   "f1_negative": 0.494,
+   "f1_positive": 0.612,
+   "f1_non_tumour": 0.622,
+   "mean_f1": 0.576,
+   "mean_abs_tps_difference": 12.9,
+   "max_abs_tps_difference": 57.6,
+   "same_category": 6,
+   "kappa": 0.44
+  },
+  "P5": {
+   "patients": 9,
+   "f1_negative": 0.468,
+   "f1_positive": 0.63,
+   "f1_non_tumour": 0.68,
+   "mean_f1": 0.593,
+   "mean_abs_tps_difference": 13.2,
+   "max_abs_tps_difference": 68.8,
+   "same_category": 7,
+   "kappa": 0.64
+  },
+  "P6": {
+   "patients": 9,
+   "f1_negative": 0.524,
+   "f1_positive": 0.602,
+   "f1_non_tumour": 0.699,
+   "mean_f1": 0.608,
+   "mean_abs_tps_difference": 12.0,
+   "max_abs_tps_difference": 57.4,
+   "same_category": 6,
+   "kappa": 0.48
+  }
+ },
+ "patients": [
+  {
+   "patient": 1,
+   "tps": {
+    "P1": 13.9,
+    "P2": 0.0,
+    "P3": 24.3,
+    "model": 5.2
+   },
+   "tumour_cells": {
+    "P1": 367,
+    "P2": 83,
+    "P3": 70,
+    "model": 96
+   },
+   "readers_split": true
+  },
+  {
+   "patient": 72,
+   "tps": {
+    "P1": 74.4,
+    "P2": 81.9,
+    "P3": 76.0,
+    "model": 74.4
+   },
+   "tumour_cells": {
+    "P1": 835,
+    "P2": 871,
+    "P3": 613,
+    "model": 665
+   },
+   "readers_split": false
+  },
+  {
+   "patient": 73,
+   "tps": {
+    "P1": 74.2,
+    "P2": 48.4,
+    "P3": 68.9,
+    "model": 20.0
+   },
+   "tumour_cells": {
+    "P1": 442,
+    "P2": 306,
+    "P3": 209,
+    "model": 265
+   },
+   "readers_split": true
+  },
+  {
+   "patient": 74,
+   "tps": {
+    "P1": 71.2,
+    "P2": 99.1,
+    "P3": 100.0,
+    "model": 100.0
+   },
+   "tumour_cells": {
+    "P1": 777,
+    "P2": 220,
+    "P3": 195,
+    "model": 124
+   },
+   "readers_split": false
+  },
+  {
+   "patient": 75,
+   "tps": {
+    "P1": 88.2,
+    "P2": 88.6,
+    "P3": 100.0,
+    "model": 62.4
+   },
+   "tumour_cells": {
+    "P1": 331,
+    "P2": 220,
+    "P3": 198,
+    "model": 205
+   },
+   "readers_split": false
+  },
+  {
+   "patient": 127,
+   "tps": {
+    "P1": 44.4,
+    "P2": 26.6,
+    "P3": 40.7,
+    "model": 0.8
+   },
+   "tumour_cells": {
+    "P1": 502,
+    "P2": 414,
+    "P3": 302,
+    "model": 258
+   },
+   "readers_split": false
+  },
+  {
+   "patient": 128,
+   "tps": {
+    "P1": 16.2,
+    "P2": 10.8,
+    "P3": 18.0,
+    "model": 9.5
+   },
+   "tumour_cells": {
+    "P1": 481,
+    "P2": 407,
+    "P3": 338,
+    "model": 443
+   },
+   "readers_split": false
+  },
+  {
+   "patient": 129,
+   "tps": {
+    "P1": 3.3,
+    "P2": 4.5,
+    "P3": 0.0,
+    "model": 0.0
+   },
+   "tumour_cells": {
+    "P1": 123,
+    "P2": 134,
+    "P3": 153,
+    "model": 142
+   },
+   "readers_split": true
+  },
+  {
+   "patient": 130,
+   "tps": {
+    "P1": 34.7,
+    "P2": 0.0,
+    "P3": 0.6,
+    "model": 25.8
+   },
+   "tumour_cells": {
+    "P1": 404,
+    "P2": 200,
+    "P3": 158,
+    "model": 306
+   },
+   "readers_split": true
+  },
+  {
+   "patient": 131,
+   "tps": {
+    "P1": 70.2,
+    "P2": 79.9,
+    "P3": 100.0,
+    "model": 50.5
+   },
+   "tumour_cells": {
+    "P1": 494,
+    "P2": 328,
+    "P3": 318,
+    "model": 103
+   },
+   "readers_split": false
+  },
+  {
+   "patient": 132,
+   "tps": {
+    "P1": 94.0,
+    "P2": 100.0,
+    "P3": 100.0,
+    "model": 100.0
+   },
+   "tumour_cells": {
+    "P1": 200,
+    "P2": 188,
+    "P3": 241,
+    "model": 130
+   },
+   "readers_split": false
+  },
+  {
+   "patient": 133,
+   "tps": {
+    "P1": 98.4,
+    "P2": 100.0,
+    "P3": 100.0,
+    "model": 100.0
+   },
+   "tumour_cells": {
+    "P1": 317,
+    "P2": 177,
+    "P3": 142,
+    "model": 193
+   },
+   "readers_split": false
+  },
+  {
+   "patient": 134,
+   "tps": {
+    "P4": 41.4,
+    "P5": 32.2,
+    "P6": 32.3,
+    "model": 67.5
+   },
+   "tumour_cells": {
+    "P4": 437,
+    "P5": 475,
+    "P6": 331,
+    "model": 292
+   },
+   "readers_split": false
+  },
+  {
+   "patient": 135,
+   "tps": {
+    "P4": 13.1,
+    "P5": 7.1,
+    "P6": 10.0,
+    "model": 2.2
+   },
+   "tumour_cells": {
+    "P4": 267,
+    "P5": 252,
+    "P6": 231,
+    "model": 228
+   },
+   "readers_split": false
+  },
+  {
+   "patient": 136,
+   "tps": {
+    "P4": 33.9,
+    "P5": 22.7,
+    "P6": 34.0,
+    "model": 91.5
+   },
+   "tumour_cells": {
+    "P4": 378,
+    "P5": 392,
+    "P6": 244,
+    "model": 82
+   },
+   "readers_split": false
+  },
+  {
+   "patient": 137,
+   "tps": {
+    "P4": 100.0,
+    "P5": 97.8,
+    "P6": 100.0,
+    "model": 100.0
+   },
+   "tumour_cells": {
+    "P4": 310,
+    "P5": 315,
+    "P6": 283,
+    "model": 578
+   },
+   "readers_split": false
+  },
+  {
+   "patient": 138,
+   "tps": {
+    "P4": 99.6,
+    "P5": 100.0,
+    "P6": 100.0,
+    "model": 100.0
+   },
+   "tumour_cells": {
+    "P4": 226,
+    "P5": 291,
+    "P6": 142,
+    "model": 47
+   },
+   "readers_split": false
+  },
+  {
+   "patient": 139,
+   "tps": {
+    "P4": 7.2,
+    "P5": 2.0,
+    "P6": 0.0,
+    "model": 5.9
+   },
+   "tumour_cells": {
+    "P4": 321,
+    "P5": 352,
+    "P6": 230,
+    "model": 236
+   },
+   "readers_split": true
+  },
+  {
+   "patient": 140,
+   "tps": {
+    "P4": 11.6,
+    "P5": 5.7,
+    "P6": 3.9,
+    "model": 2.4
+   },
+   "tumour_cells": {
+    "P4": 112,
+    "P5": 122,
+    "P6": 103,
+    "model": 41
+   },
+   "readers_split": false
+  },
+  {
+   "patient": 141,
+   "tps": {
+    "P4": 100.0,
+    "P5": 100.0,
+    "P6": 100.0,
+    "model": 100.0
+   },
+   "tumour_cells": {
+    "P4": 315,
+    "P5": 328,
+    "P6": 295,
+    "model": 513
+   },
+   "readers_split": false
+  },
+  {
+   "patient": 142,
+   "tps": {
+    "P4": 10.3,
+    "P5": 0.5,
+    "P6": 0.0,
+    "model": 0.0
+   },
+   "tumour_cells": {
+    "P4": 426,
+    "P5": 422,
+    "P6": 276,
+    "model": 58
+   },
+   "readers_split": true
+  }
+ ],
+ "summary": {
+  "patients": 21,
+  "readers_split_at_1": 5,
+  "readers_split_at_50": 1,
+  "readers_split_any": 6,
+  "median_reader_range": 7.7
+ }
+}

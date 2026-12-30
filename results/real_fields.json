@@ -1,0 +1,425 @@
+{
+ "source": "Pan-M gold standard, vectra_colon and vectra_pancreas (6 fields)",
+ "fields": [
+  {
+   "field": "colon-3e50",
+   "cells": 10200,
+   "ambiguous_negative": {
+    "counts": {
+     "tumour_pos": 1,
+     "tumour_neg": 4828,
+     "immune_pos": 18,
+     "immune_neg": 641,
+     "other": 4712
+    },
+    "tps": 0.021,
+    "tps_ci": [
+     0.004,
+     0.117
+    ],
+    "cps": 0.393,
+    "cps_ci": [
+     0.255,
+     0.631
+    ],
+    "cps_if_unmarked_cells_are_immune": 1.056,
+    "ic_percent_of_cell_area": 0.125,
+    "verdicts": {
+     "nsclc_tps1": false,
+     "nsclc_tps50": false,
+     "hnscc_cps1": false,
+     "cervical_cps1": false,
+     "gastric_cps1": false,
+     "tnbc_cps10": false,
+     "uc_cps10": false,
+     "nsclc_sp142": false,
+     "uc_ic5": false,
+     "tnbc_ic1": false
+    }
+   },
+   "ambiguous_positive": {
+    "counts": {
+     "tumour_pos": 2,
+     "tumour_neg": 4827,
+     "immune_pos": 78,
+     "immune_neg": 581,
+     "other": 4712
+    },
+    "tps": 0.041,
+    "tps_ci": [
+     0.011,
+     0.151
+    ],
+    "cps": 1.657,
+    "cps_ci": [
+     1.332,
+     2.075
+    ],
+    "cps_if_unmarked_cells_are_immune": 3.624,
+    "ic_percent_of_cell_area": 0.742,
+    "verdicts": {
+     "nsclc_tps1": false,
+     "nsclc_tps50": false,
+     "hnscc_cps1": true,
+     "cervical_cps1": true,
+     "gastric_cps1": true,
+     "tnbc_cps10": false,
+     "uc_cps10": false,
+     "nsclc_sp142": false,
+     "uc_ic5": false,
+     "tnbc_ic1": false
+    }
+   }
+  },
+  {
+   "field": "colon-49e5",
+   "cells": 16018,
+   "ambiguous_negative": {
+    "counts": {
+     "tumour_pos": 45,
+     "tumour_neg": 5527,
+     "immune_pos": 332,
+     "immune_neg": 6356,
+     "other": 3758
+    },
+    "tps": 0.808,
+    "tps_ci": [
+     0.604,
+     1.079
+    ],
+    "cps": 6.766,
+    "cps_ci": [
+     6.109,
+     7.514
+    ],
+    "cps_if_unmarked_cells_are_immune": 8.991,
+    "ic_percent_of_cell_area": 1.749,
+    "verdicts": {
+     "nsclc_tps1": false,
+     "nsclc_tps50": false,
+     "hnscc_cps1": true,
+     "cervical_cps1": true,
+     "gastric_cps1": true,
+     "tnbc_cps10": false,
+     "uc_cps10": false,
+     "nsclc_sp142": false,
+     "uc_ic5": false,
+     "tnbc_ic1": true
+    }
+   },
+   "ambiguous_positive": {
+    "counts": {
+     "tumour_pos": 86,
+     "tumour_neg": 5486,
+     "immune_pos": 587,
+     "immune_neg": 6101,
+     "other": 3758
+    },
+    "tps": 1.543,
+    "tps_ci": [
+     1.252,
+     1.902
+    ],
+    "cps": 12.078,
+    "cps_ci": [
+     11.171,
+     13.08
+    ],
+    "cps_if_unmarked_cells_are_immune": 16.224,
+    "ic_percent_of_cell_area": 3.296,
+    "verdicts": {
+     "nsclc_tps1": true,
+     "nsclc_tps50": false,
+     "hnscc_cps1": true,
+     "cervical_cps1": true,
+     "gastric_cps1": true,
+     "tnbc_cps10": true,
+     "uc_cps10": true,
+     "nsclc_sp142": false,
+     "uc_ic5": false,
+     "tnbc_ic1": true
+    }
+   }
+  },
+  {
+   "field": "colon-9c68",
+   "cells": 13495,
+   "ambiguous_negative": {
+    "counts": {
+     "tumour_pos": 1,
+     "tumour_neg": 6395,
+     "immune_pos": 178,
+     "immune_neg": 444,
+     "other": 6477
+    },
+    "tps": 0.016,
+    "tps_ci": [
+     0.003,
+     0.089
+    ],
+    "cps": 2.799,
+    "cps_ci": [
+     2.414,
+     3.251
+    ],
+    "cps_if_unmarked_cells_are_immune": 4.003,
+    "ic_percent_of_cell_area": 1.299,
+    "verdicts": {
+     "nsclc_tps1": false,
+     "nsclc_tps50": false,
+     "hnscc_cps1": true,
+     "cervical_cps1": true,
+     "gastric_cps1": true,
+     "tnbc_cps10": false,
+     "uc_cps10": false,
+     "nsclc_sp142": false,
+     "uc_ic5": false,
+     "tnbc_ic1": true
+    }
+   },
+   "ambiguous_positive": {
+    "counts": {
+     "tumour_pos": 6,
+     "tumour_neg": 6390,
+     "immune_pos": 292,
+     "immune_neg": 330,
+     "other": 6477
+    },
+    "tps": 0.094,
+    "tps_ci": [
+     0.043,
+     0.205
+    ],
+    "cps": 4.659,
+    "cps_ci": [
+     4.152,
+     5.238
+    ],
+    "cps_if_unmarked_cells_are_immune": 6.832,
+    "ic_percent_of_cell_area": 2.096,
+    "verdicts": {
+     "nsclc_tps1": false,
+     "nsclc_tps50": false,
+     "hnscc_cps1": true,
+     "cervical_cps1": true,
+     "gastric_cps1": true,
+     "tnbc_cps10": false,
+     "uc_cps10": false,
+     "nsclc_sp142": false,
+     "uc_ic5": false,
+     "tnbc_ic1": true
+    }
+   }
+  },
+  {
+   "field": "pancreas-0852",
+   "cells": 9813,
+   "ambiguous_negative": {
+    "counts": {
+     "tumour_pos": 8,
+     "tumour_neg": 3454,
+     "immune_pos": 38,
+     "immune_neg": 349,
+     "other": 5964
+    },
+    "tps": 0.231,
+    "tps_ci": [
+     0.117,
+     0.455
+    ],
+    "cps": 1.329,
+    "cps_ci": [
+     1.008,
+     1.797
+    ],
+    "cps_if_unmarked_cells_are_immune": 1.704,
+    "ic_percent_of_cell_area": 0.33,
+    "verdicts": {
+     "nsclc_tps1": false,
+     "nsclc_tps50": false,
+     "hnscc_cps1": true,
+     "cervical_cps1": true,
+     "gastric_cps1": true,
+     "tnbc_cps10": false,
+     "uc_cps10": false,
+     "nsclc_sp142": false,
+     "uc_ic5": false,
+     "tnbc_ic1": false
+    }
+   },
+   "ambiguous_positive": {
+    "counts": {
+     "tumour_pos": 15,
+     "tumour_neg": 3447,
+     "immune_pos": 67,
+     "immune_neg": 320,
+     "other": 5964
+    },
+    "tps": 0.433,
+    "tps_ci": [
+     0.263,
+     0.714
+    ],
+    "cps": 2.369,
+    "cps_ci": [
+     1.92,
+     2.966
+    ],
+    "cps_if_unmarked_cells_are_immune": 4.131,
+    "ic_percent_of_cell_area": 0.651,
+    "verdicts": {
+     "nsclc_tps1": false,
+     "nsclc_tps50": false,
+     "hnscc_cps1": true,
+     "cervical_cps1": true,
+     "gastric_cps1": true,
+     "tnbc_cps10": false,
+     "uc_cps10": false,
+     "nsclc_sp142": false,
+     "uc_ic5": false,
+     "tnbc_ic1": false
+    }
+   }
+  },
+  {
+   "field": "pancreas-8f39",
+   "cells": 6848,
+   "ambiguous_negative": {
+    "counts": {
+     "tumour_pos": 72,
+     "tumour_neg": 2926,
+     "immune_pos": 31,
+     "immune_neg": 831,
+     "other": 2988
+    },
+    "tps": 2.402,
+    "tps_ci": [
+     1.911,
+     3.014
+    ],
+    "cps": 3.436,
+    "cps_ci": [
+     2.857,
+     4.187
+    ],
+    "cps_if_unmarked_cells_are_immune": 3.836,
+    "ic_percent_of_cell_area": 0.404,
+    "verdicts": {
+     "nsclc_tps1": true,
+     "nsclc_tps50": false,
+     "hnscc_cps1": true,
+     "cervical_cps1": true,
+     "gastric_cps1": true,
+     "tnbc_cps10": false,
+     "uc_cps10": false,
+     "nsclc_sp142": false,
+     "uc_ic5": false,
+     "tnbc_ic1": false
+    }
+   },
+   "ambiguous_positive": {
+    "counts": {
+     "tumour_pos": 177,
+     "tumour_neg": 2821,
+     "immune_pos": 81,
+     "immune_neg": 781,
+     "other": 2988
+    },
+    "tps": 5.904,
+    "tps_ci": [
+     5.115,
+     6.805
+    ],
+    "cps": 8.606,
+    "cps_ci": [
+     7.653,
+     9.726
+    ],
+    "cps_if_unmarked_cells_are_immune": 10.64,
+    "ic_percent_of_cell_area": 1.017,
+    "verdicts": {
+     "nsclc_tps1": true,
+     "nsclc_tps50": false,
+     "hnscc_cps1": true,
+     "cervical_cps1": true,
+     "gastric_cps1": true,
+     "tnbc_cps10": false,
+     "uc_cps10": false,
+     "nsclc_sp142": false,
+     "uc_ic5": false,
+     "tnbc_ic1": true
+    }
+   }
+  },
+  {
+   "field": "pancreas-ce41",
+   "cells": 7558,
+   "ambiguous_negative": {
+    "counts": {
+     "tumour_pos": 28,
+     "tumour_neg": 266,
+     "immune_pos": 30,
+     "immune_neg": 1758,
+     "other": 5476
+    },
+    "tps": 9.524,
+    "tps_ci": [
+     6.672,
+     13.42
+    ],
+    "cps": 19.728,
+    "cps_ci": [
+     15.456,
+     25.772
+    ],
+    "cps_if_unmarked_cells_are_immune": 34.354,
+    "ic_percent_of_cell_area": 0.368,
+    "verdicts": {
+     "nsclc_tps1": true,
+     "nsclc_tps50": false,
+     "hnscc_cps1": true,
+     "cervical_cps1": true,
+     "gastric_cps1": true,
+     "tnbc_cps10": true,
+     "uc_cps10": true,
+     "nsclc_sp142": false,
+     "uc_ic5": false,
+     "tnbc_ic1": false
+    }
+   },
+   "ambiguous_positive": {
+    "counts": {
+     "tumour_pos": 46,
+     "tumour_neg": 248,
+     "immune_pos": 76,
+     "immune_neg": 1712,
+     "other": 5476
+    },
+    "tps": 15.646,
+    "tps_ci": [
+     11.94,
+     20.239
+    ],
+    "cps": 41.497,
+    "cps_ci": [
+     34.656,
+     50.201
+    ],
+    "cps_if_unmarked_cells_are_immune": 78.571,
+    "ic_percent_of_cell_area": 1.155,
+    "verdicts": {
+     "nsclc_tps1": true,
+     "nsclc_tps50": false,
+     "hnscc_cps1": true,
+     "cervical_cps1": true,
+     "gastric_cps1": true,
+     "tnbc_cps10": true,
+     "uc_cps10": true,
+     "nsclc_sp142": false,
+     "uc_ic5": false,
+     "tnbc_ic1": true
+    }
+   }
+  }
+ ]
+}

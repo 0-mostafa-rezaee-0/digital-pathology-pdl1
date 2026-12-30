@@ -1,0 +1,99 @@
+{
+ "train_regions": 185,
+ "validation_regions": 61,
+ "batch": 20,
+ "planned_steps": 5000,
+ "log": [
+  {
+   "step": 500,
+   "loss": 1.236,
+   "threshold": 0.35,
+   "f1_negative": 0.608,
+   "f1_positive": 0.507,
+   "f1_non_tumour": 0.696,
+   "minutes": 3.9
+  },
+  {
+   "step": 1000,
+   "loss": 0.769,
+   "threshold": 0.35,
+   "f1_negative": 0.621,
+   "f1_positive": 0.533,
+   "f1_non_tumour": 0.575,
+   "minutes": 7.4
+  },
+  {
+   "step": 1500,
+   "loss": 0.693,
+   "threshold": 0.35,
+   "f1_negative": 0.214,
+   "f1_positive": 0.572,
+   "f1_non_tumour": 0.698,
+   "minutes": 10.6
+  },
+  {
+   "step": 2000,
+   "loss": 0.666,
+   "threshold": 0.4,
+   "f1_negative": 0.657,
+   "f1_positive": 0.586,
+   "f1_non_tumour": 0.67,
+   "minutes": 15.1
+  },
+  {
+   "step": 2500,
+   "loss": 0.634,
+   "threshold": 0.35,
+   "f1_negative": 0.456,
+   "f1_positive": 0.602,
+   "f1_non_tumour": 0.723,
+   "minutes": 18.3
+  },
+  {
+   "step": 3000,
+   "loss": 0.61,
+   "threshold": 0.4,
+   "f1_negative": 0.685,
+   "f1_positive": 0.56,
+   "f1_non_tumour": 0.715,
+   "minutes": 21.7
+  },
+  {
+   "step": 3500,
+   "loss": 0.592,
+   "threshold": 0.35,
+   "f1_negative": 0.678,
+   "f1_positive": 0.603,
+   "f1_non_tumour": 0.75,
+   "minutes": 25.6
+  },
+  {
+   "step": 4000,
+   "loss": 0.56,
+   "threshold": 0.35,
+   "f1_negative": 0.647,
+   "f1_positive": 0.616,
+   "f1_non_tumour": 0.757,
+   "minutes": 28.8
+  },
+  {
+   "step": 4500,
+   "loss": 0.534,
+   "threshold": 0.35,
+   "f1_negative": 0.646,
+   "f1_positive": 0.641,
+   "f1_non_tumour": 0.758,
+   "minutes": 32.1
+  },
+  {
+   "step": 5000,
+   "loss": 0.528,
+   "threshold": 0.35,
+   "f1_negative": 0.668,
+   "f1_positive": 0.641,
+   "f1_non_tumour": 0.764,
+   "minutes": 36.0
+  }
+ ],
+ "best_mean_f1": 0.691
+}

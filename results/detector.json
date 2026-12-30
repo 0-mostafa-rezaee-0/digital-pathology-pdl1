@@ -1,0 +1,305 @@
+{
+ "threshold": 0.35,
+ "training_step": 5000,
+ "weights": 924483,
+ "radius_um": 10,
+ "reader_vs_reader": {
+  "f1_negative": 0.677,
+  "f1_positive": 0.697,
+  "f1_non_tumour": 0.708,
+  "mean_f1": 0.694,
+  "mean_abs_tps_difference": 7.5,
+  "same_category": "51 of 63"
+ },
+ "small_model_vs_reader": {
+  "f1_negative": 0.605,
+  "f1_positive": 0.556,
+  "f1_non_tumour": 0.663,
+  "mean_f1": 0.608,
+  "mean_abs_tps_difference": 11.7,
+  "same_category": "53 of 63",
+  "pooled_mean_f1": 0.609,
+  "pooled_mean_f1_ci95_over_patients": [
+   0.558,
+   0.65
+  ]
+ },
+ "authors_model_vs_reader": {
+  "f1_negative": 0.561,
+  "f1_positive": 0.566,
+  "f1_non_tumour": 0.681,
+  "mean_f1": 0.602,
+  "mean_abs_tps_difference": 14.6,
+  "same_category": "45 of 63",
+  "pooled_mean_f1": 0.603,
+  "pooled_mean_f1_ci95_over_patients": [
+   0.535,
+   0.653
+  ]
+ },
+ "patients": [
+  {
+   "patient": 1,
+   "readers": [
+    0.0,
+    13.9,
+    24.3
+   ],
+   "small_model": 4.2,
+   "tumour_cells_found": 168,
+   "inside_reader_range": true,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 72,
+   "readers": [
+    74.4,
+    76.0,
+    81.9
+   ],
+   "small_model": 71.2,
+   "tumour_cells_found": 663,
+   "inside_reader_range": false,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 73,
+   "readers": [
+    48.4,
+    68.9,
+    74.2
+   ],
+   "small_model": 34.4,
+   "tumour_cells_found": 334,
+   "inside_reader_range": false,
+   "same_category_as_median_reader": false
+  },
+  {
+   "patient": 74,
+   "readers": [
+    71.2,
+    99.1,
+    100.0
+   ],
+   "small_model": 99.1,
+   "tumour_cells_found": 114,
+   "inside_reader_range": true,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 75,
+   "readers": [
+    88.2,
+    88.6,
+    100.0
+   ],
+   "small_model": 67.6,
+   "tumour_cells_found": 213,
+   "inside_reader_range": false,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 127,
+   "readers": [
+    26.6,
+    40.7,
+    44.4
+   ],
+   "small_model": 7.5,
+   "tumour_cells_found": 253,
+   "inside_reader_range": false,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 128,
+   "readers": [
+    10.8,
+    16.2,
+    18.0
+   ],
+   "small_model": 5.2,
+   "tumour_cells_found": 407,
+   "inside_reader_range": false,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 129,
+   "readers": [
+    0.0,
+    3.3,
+    4.5
+   ],
+   "small_model": 0.0,
+   "tumour_cells_found": 173,
+   "inside_reader_range": true,
+   "same_category_as_median_reader": false
+  },
+  {
+   "patient": 130,
+   "readers": [
+    0.0,
+    0.6,
+    34.7
+   ],
+   "small_model": 20.9,
+   "tumour_cells_found": 301,
+   "inside_reader_range": true,
+   "same_category_as_median_reader": false
+  },
+  {
+   "patient": 131,
+   "readers": [
+    70.2,
+    79.9,
+    100.0
+   ],
+   "small_model": 58.1,
+   "tumour_cells_found": 129,
+   "inside_reader_range": false,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 132,
+   "readers": [
+    94.0,
+    100.0,
+    100.0
+   ],
+   "small_model": 97.0,
+   "tumour_cells_found": 165,
+   "inside_reader_range": true,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 133,
+   "readers": [
+    98.4,
+    100.0,
+    100.0
+   ],
+   "small_model": 97.0,
+   "tumour_cells_found": 199,
+   "inside_reader_range": false,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 134,
+   "readers": [
+    32.2,
+    32.3,
+    41.4
+   ],
+   "small_model": 49.6,
+   "tumour_cells_found": 713,
+   "inside_reader_range": false,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 135,
+   "readers": [
+    7.1,
+    10.0,
+    13.1
+   ],
+   "small_model": 9.9,
+   "tumour_cells_found": 335,
+   "inside_reader_range": true,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 136,
+   "readers": [
+    22.7,
+    33.9,
+    34.0
+   ],
+   "small_model": 37.7,
+   "tumour_cells_found": 446,
+   "inside_reader_range": false,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 137,
+   "readers": [
+    97.8,
+    100.0,
+    100.0
+   ],
+   "small_model": 91.7,
+   "tumour_cells_found": 787,
+   "inside_reader_range": false,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 138,
+   "readers": [
+    99.6,
+    100.0,
+    100.0
+   ],
+   "small_model": 74.0,
+   "tumour_cells_found": 581,
+   "inside_reader_range": false,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 139,
+   "readers": [
+    0.0,
+    2.0,
+    7.2
+   ],
+   "small_model": 14.0,
+   "tumour_cells_found": 406,
+   "inside_reader_range": false,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 140,
+   "readers": [
+    3.9,
+    5.7,
+    11.6
+   ],
+   "small_model": 9.3,
+   "tumour_cells_found": 193,
+   "inside_reader_range": true,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 141,
+   "readers": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "small_model": 97.2,
+   "tumour_cells_found": 633,
+   "inside_reader_range": false,
+   "same_category_as_median_reader": true
+  },
+  {
+   "patient": 142,
+   "readers": [
+    0.0,
+    0.5,
+    10.3
+   ],
+   "small_model": 7.4,
+   "tumour_cells_found": 431,
+   "inside_reader_range": true,
+   "same_category_as_median_reader": false
+  }
+ ],
+ "patient_summary": {
+  "patients": 21,
+  "same_category_as_median_reader": 17,
+  "median_abs_difference_from_median_reader": 8.3
+ },
+ "nuclei": {
+  "regions": 32,
+  "radius_um": 4,
+  "reader_vs_reader_f1": 0.866,
+  "small_model_vs_reader_f1": 0.873
+ }
+}

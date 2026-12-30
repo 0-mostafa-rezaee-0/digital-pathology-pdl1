@@ -1,0 +1,723 @@
+{
+ "draws_per_region": 4000,
+ "by_n": {
+  "50": {
+   "regions": 96,
+   "patients": 40,
+   "plans": {
+    "random": {
+     "median_deff": 0.94,
+     "iqr_deff": [
+      0.89,
+      0.97
+     ],
+     "mean_coverage": 0.954,
+     "mean_coverage_patients_equal": 0.953,
+     "tps5to95": {
+      "regions": 47,
+      "patients": 22,
+      "median_deff": 0.94,
+      "mean_coverage": 0.961,
+      "mean_abs_error": 4.16
+     },
+     "tps30to70": {
+      "regions": 13,
+      "wrong_side_of_50": 0.164,
+      "interval_clears_50_on_wrong_side": 0.003
+     },
+     "tps0.2to5": {
+      "regions": 21,
+      "wrong_side_of_1": 0.284,
+      "interval_clears_1_on_wrong_side": 0.01
+     }
+    },
+    "1": {
+     "median_deff": 5.76,
+     "iqr_deff": [
+      1.44,
+      13.68
+     ],
+     "mean_coverage": 0.683,
+     "mean_coverage_patients_equal": 0.756,
+     "tps5to95": {
+      "regions": 47,
+      "patients": 22,
+      "median_deff": 13.09,
+      "mean_coverage": 0.432,
+      "mean_abs_error": 16.01
+     },
+     "tps30to70": {
+      "regions": 13,
+      "wrong_side_of_50": 0.337,
+      "interval_clears_50_on_wrong_side": 0.199
+     },
+     "tps0.2to5": {
+      "regions": 21,
+      "wrong_side_of_1": 0.389,
+      "interval_clears_1_on_wrong_side": 0.023
+     }
+    },
+    "5": {
+     "median_deff": 3.83,
+     "iqr_deff": [
+      1.36,
+      6.04
+     ],
+     "mean_coverage": 0.77,
+     "mean_coverage_patients_equal": 0.817,
+     "tps5to95": {
+      "regions": 47,
+      "patients": 22,
+      "median_deff": 5.73,
+      "mean_coverage": 0.611,
+      "mean_abs_error": 10.08
+     },
+     "tps30to70": {
+      "regions": 13,
+      "wrong_side_of_50": 0.301,
+      "interval_clears_50_on_wrong_side": 0.094
+     },
+     "tps0.2to5": {
+      "regions": 21,
+      "wrong_side_of_1": 0.36,
+      "interval_clears_1_on_wrong_side": 0.023
+     }
+    }
+   }
+  },
+  "100": {
+   "regions": 71,
+   "patients": 28,
+   "plans": {
+    "random": {
+     "median_deff": 0.92,
+     "iqr_deff": [
+      0.9,
+      0.95
+     ],
+     "mean_coverage": 0.95,
+     "mean_coverage_patients_equal": 0.949,
+     "tps5to95": {
+      "regions": 31,
+      "patients": 14,
+      "median_deff": 0.92,
+      "mean_coverage": 0.96,
+      "mean_abs_error": 2.85
+     },
+     "tps30to70": {
+      "regions": 7,
+      "wrong_side_of_50": 0.098,
+      "interval_clears_50_on_wrong_side": 0.001
+     },
+     "tps0.2to5": {
+      "regions": 12,
+      "wrong_side_of_1": 0.282,
+      "interval_clears_1_on_wrong_side": 0.008
+     }
+    },
+    "1": {
+     "median_deff": 6.87,
+     "iqr_deff": [
+      1.4,
+      17.62
+     ],
+     "mean_coverage": 0.588,
+     "mean_coverage_patients_equal": 0.651,
+     "tps5to95": {
+      "regions": 31,
+      "patients": 14,
+      "median_deff": 18.25,
+      "mean_coverage": 0.262,
+      "mean_abs_error": 14.23
+     },
+     "tps30to70": {
+      "regions": 7,
+      "wrong_side_of_50": 0.315,
+      "interval_clears_50_on_wrong_side": 0.218
+     },
+     "tps0.2to5": {
+      "regions": 12,
+      "wrong_side_of_1": 0.394,
+      "interval_clears_1_on_wrong_side": 0.032
+     }
+    },
+    "5": {
+     "median_deff": 5.71,
+     "iqr_deff": [
+      1.56,
+      9.82
+     ],
+     "mean_coverage": 0.665,
+     "mean_coverage_patients_equal": 0.717,
+     "tps5to95": {
+      "regions": 31,
+      "patients": 14,
+      "median_deff": 9.76,
+      "mean_coverage": 0.423,
+      "mean_abs_error": 9.5
+     },
+     "tps30to70": {
+      "regions": 7,
+      "wrong_side_of_50": 0.267,
+      "interval_clears_50_on_wrong_side": 0.124
+     },
+     "tps0.2to5": {
+      "regions": 12,
+      "wrong_side_of_1": 0.384,
+      "interval_clears_1_on_wrong_side": 0.035
+     }
+    }
+   }
+  },
+  "200": {
+   "regions": 51,
+   "patients": 25,
+   "plans": {
+    "random": {
+     "median_deff": 0.88,
+     "iqr_deff": [
+      0.84,
+      0.91
+     ],
+     "mean_coverage": 0.952,
+     "mean_coverage_patients_equal": 0.95,
+     "tps5to95": {
+      "regions": 20,
+      "patients": 10,
+      "median_deff": 0.87,
+      "mean_coverage": 0.966,
+      "mean_abs_error": 1.98
+     },
+     "tps30to70": {
+      "regions": 4,
+      "wrong_side_of_50": 0.058,
+      "interval_clears_50_on_wrong_side": 0.0
+     },
+     "tps0.2to5": {
+      "regions": 9,
+      "wrong_side_of_1": 0.176,
+      "interval_clears_1_on_wrong_side": 0.004
+     }
+    },
+    "1": {
+     "median_deff": 7.55,
+     "iqr_deff": [
+      1.37,
+      30.08
+     ],
+     "mean_coverage": 0.557,
+     "mean_coverage_patients_equal": 0.587,
+     "tps5to95": {
+      "regions": 20,
+      "patients": 10,
+      "median_deff": 31.41,
+      "mean_coverage": 0.236,
+      "mean_abs_error": 12.31
+     },
+     "tps30to70": {
+      "regions": 4,
+      "wrong_side_of_50": 0.285,
+      "interval_clears_50_on_wrong_side": 0.176
+     },
+     "tps0.2to5": {
+      "regions": 9,
+      "wrong_side_of_1": 0.354,
+      "interval_clears_1_on_wrong_side": 0.047
+     }
+    },
+    "5": {
+     "median_deff": 6.65,
+     "iqr_deff": [
+      1.59,
+      15.42
+     ],
+     "mean_coverage": 0.615,
+     "mean_coverage_patients_equal": 0.646,
+     "tps5to95": {
+      "regions": 20,
+      "patients": 10,
+      "median_deff": 15.44,
+      "mean_coverage": 0.359,
+      "mean_abs_error": 8.47
+     },
+     "tps30to70": {
+      "regions": 4,
+      "wrong_side_of_50": 0.213,
+      "interval_clears_50_on_wrong_side": 0.11
+     },
+     "tps0.2to5": {
+      "regions": 9,
+      "wrong_side_of_1": 0.324,
+      "interval_clears_1_on_wrong_side": 0.04
+     }
+    }
+   }
+  },
+  "400": {
+   "regions": 21,
+   "patients": 12,
+   "plans": {
+    "random": {
+     "median_deff": 0.87,
+     "iqr_deff": [
+      0.83,
+      0.89
+     ],
+     "mean_coverage": 0.953,
+     "mean_coverage_patients_equal": 0.951,
+     "tps5to95": {
+      "regions": 8,
+      "patients": 4,
+      "median_deff": 0.86,
+      "mean_coverage": 0.964,
+      "mean_abs_error": 1.21
+     },
+     "tps30to70": {
+      "regions": 0,
+      "wrong_side_of_50": null,
+      "interval_clears_50_on_wrong_side": null
+     },
+     "tps0.2to5": {
+      "regions": 6,
+      "wrong_side_of_1": 0.051,
+      "interval_clears_1_on_wrong_side": 0.0
+     }
+    },
+    "1": {
+     "median_deff": 14.11,
+     "iqr_deff": [
+      2.49,
+      43.53
+     ],
+     "mean_coverage": 0.474,
+     "mean_coverage_patients_equal": 0.551,
+     "tps5to95": {
+      "regions": 8,
+      "patients": 4,
+      "median_deff": 42.78,
+      "mean_coverage": 0.137,
+      "mean_abs_error": 10.11
+     },
+     "tps30to70": {
+      "regions": 0,
+      "wrong_side_of_50": null,
+      "interval_clears_50_on_wrong_side": null
+     },
+     "tps0.2to5": {
+      "regions": 6,
+      "wrong_side_of_1": 0.382,
+      "interval_clears_1_on_wrong_side": 0.18
+     }
+    },
+    "5": {
+     "median_deff": 10.48,
+     "iqr_deff": [
+      2.13,
+      25.21
+     ],
+     "mean_coverage": 0.541,
+     "mean_coverage_patients_equal": 0.603,
+     "tps5to95": {
+      "regions": 8,
+      "patients": 4,
+      "median_deff": 27.73,
+      "mean_coverage": 0.274,
+      "mean_abs_error": 7.32
+     },
+     "tps30to70": {
+      "regions": 0,
+      "wrong_side_of_50": null,
+      "interval_clears_50_on_wrong_side": null
+     },
+     "tps0.2to5": {
+      "regions": 6,
+      "wrong_side_of_1": 0.315,
+      "interval_clears_1_on_wrong_side": 0.13
+     }
+    }
+   }
+  }
+ },
+ "same_large_regions": {
+  "regions": 8,
+  "patients": 4,
+  "coverage": {
+   "50": {
+    "random": 0.961,
+    "1": 0.436,
+    "5": 0.599
+   },
+   "100": {
+    "random": 0.955,
+    "1": 0.171,
+    "5": 0.369
+   },
+   "200": {
+    "random": 0.961,
+    "1": 0.169,
+    "5": 0.322
+   },
+   "400": {
+    "random": 0.964,
+    "1": 0.137,
+    "5": 0.274
+   }
+  }
+ },
+ "label_style_check": {
+  "n": 20,
+  "min_tumour_cells": 60,
+  "test_regions_cell_by_cell_all_readers": {
+   "region_readings": 55,
+   "patients": 17,
+   "median_deff": 3.68,
+   "mean_coverage": 0.67
+  },
+  "training_windows_outlined_groups": {
+   "windows": 91,
+   "median_deff": 3.2,
+   "mean_coverage": 0.715
+  }
+ },
+ "cps_fields": [
+  {
+   "field": "colon-3e50",
+   "tumour_cells": 4829,
+   "cps": 0.39,
+   "n": {
+    "100": {
+     "one_spot": {
+      "coverage": 0.987,
+      "median_count": 0.0,
+      "p5_p95": [
+       0.0,
+       1.0
+      ],
+      "wrong_side_of_1": 0.069
+     },
+     "scattered": {
+      "coverage": 0.936,
+      "median_count": 0.0,
+      "p5_p95": [
+       0.0,
+       2.0
+      ],
+      "wrong_side_of_1": 0.313
+     }
+    },
+    "200": {
+     "one_spot": {
+      "coverage": 0.949,
+      "median_count": 0.0,
+      "p5_p95": [
+       0.0,
+       1.0
+      ],
+      "wrong_side_of_1": 0.071
+     },
+     "scattered": {
+      "coverage": 0.956,
+      "median_count": 0.5,
+      "p5_p95": [
+       0.0,
+       1.0
+      ],
+      "wrong_side_of_1": 0.175
+     }
+    }
+   }
+  },
+  {
+   "field": "colon-49e5",
+   "tumour_cells": 5572,
+   "cps": 6.77,
+   "n": {
+    "100": {
+     "one_spot": {
+      "coverage": 0.747,
+      "median_count": 2.0,
+      "p5_p95": [
+       0.0,
+       14.0
+      ],
+      "wrong_side_of_1": 0.181
+     },
+     "scattered": {
+      "coverage": 0.957,
+      "median_count": 6.0,
+      "p5_p95": [
+       3.0,
+       11.0
+      ],
+      "wrong_side_of_1": 0.001
+     }
+    },
+    "200": {
+     "one_spot": {
+      "coverage": 0.475,
+      "median_count": 3.5,
+      "p5_p95": [
+       0.0,
+       15.0
+      ],
+      "wrong_side_of_1": 0.123
+     },
+     "scattered": {
+      "coverage": 0.955,
+      "median_count": 6.5,
+      "p5_p95": [
+       4.0,
+       10.0
+      ],
+      "wrong_side_of_1": 0.001
+     }
+    }
+   }
+  },
+  {
+   "field": "colon-9c68",
+   "tumour_cells": 6396,
+   "cps": 2.8,
+   "n": {
+    "100": {
+     "one_spot": {
+      "coverage": 0.955,
+      "median_count": 0.0,
+      "p5_p95": [
+       0.0,
+       5.0
+      ],
+      "wrong_side_of_1": 0.599
+     },
+     "scattered": {
+      "coverage": 0.978,
+      "median_count": 3.0,
+      "p5_p95": [
+       0.0,
+       6.0
+      ],
+      "wrong_side_of_1": 0.06
+     }
+    },
+    "200": {
+     "one_spot": {
+      "coverage": 0.579,
+      "median_count": 0.5,
+      "p5_p95": [
+       0.0,
+       7.5
+      ],
+      "wrong_side_of_1": 0.562
+     },
+     "scattered": {
+      "coverage": 0.969,
+      "median_count": 2.5,
+      "p5_p95": [
+       1.0,
+       5.0
+      ],
+      "wrong_side_of_1": 0.02
+     }
+    }
+   }
+  },
+  {
+   "field": "pancreas-0852",
+   "tumour_cells": 3462,
+   "cps": 1.33,
+   "n": {
+    "100": {
+     "one_spot": {
+      "coverage": 0.917,
+      "median_count": 0.0,
+      "p5_p95": [
+       0.0,
+       6.0
+      ],
+      "wrong_side_of_1": 0.785
+     },
+     "scattered": {
+      "coverage": 0.943,
+      "median_count": 1.0,
+      "p5_p95": [
+       0.0,
+       3.0
+      ],
+      "wrong_side_of_1": 0.26
+     }
+    },
+    "200": {
+     "one_spot": {
+      "coverage": 0.875,
+      "median_count": 0.0,
+      "p5_p95": [
+       0.0,
+       5.5
+      ],
+      "wrong_side_of_1": 0.699
+     },
+     "scattered": {
+      "coverage": 0.946,
+      "median_count": 1.5,
+      "p5_p95": [
+       0.0,
+       3.0
+      ],
+      "wrong_side_of_1": 0.239
+     }
+    }
+   }
+  },
+  {
+   "field": "pancreas-8f39",
+   "tumour_cells": 2998,
+   "cps": 3.44,
+   "n": {
+    "100": {
+     "one_spot": {
+      "coverage": 0.881,
+      "median_count": 2.0,
+      "p5_p95": [
+       0.0,
+       10.0
+      ],
+      "wrong_side_of_1": 0.256
+     },
+     "scattered": {
+      "coverage": 0.954,
+      "median_count": 3.0,
+      "p5_p95": [
+       1.0,
+       6.0
+      ],
+      "wrong_side_of_1": 0.021
+     }
+    },
+    "200": {
+     "one_spot": {
+      "coverage": 0.741,
+      "median_count": 2.5,
+      "p5_p95": [
+       0.0,
+       7.5
+      ],
+      "wrong_side_of_1": 0.163
+     },
+     "scattered": {
+      "coverage": 0.957,
+      "median_count": 3.5,
+      "p5_p95": [
+       1.5,
+       5.5
+      ],
+      "wrong_side_of_1": 0.005
+     }
+    }
+   }
+  },
+  {
+   "field": "pancreas-ce41",
+   "tumour_cells": 294,
+   "cps": 19.73,
+   "n": {}
+  }
+ ],
+ "cells_needed_independent": [
+  {
+   "true_tps": 0,
+   "cutoff": 1,
+   "cells": 381
+  },
+  {
+   "true_tps": 0.2,
+   "cutoff": 1,
+   "cells": 1025
+  },
+  {
+   "true_tps": 0.5,
+   "cutoff": 1,
+   "cells": 3325
+  },
+  {
+   "true_tps": 2,
+   "cutoff": 1,
+   "cells": 1349
+  },
+  {
+   "true_tps": 3,
+   "cutoff": 1,
+   "cells": 431
+  },
+  {
+   "true_tps": 5,
+   "cutoff": 1,
+   "cells": 158
+  },
+  {
+   "true_tps": 10,
+   "cutoff": 1,
+   "cells": 38
+  },
+  {
+   "true_tps": 30,
+   "cutoff": 50,
+   "cells": 64
+  },
+  {
+   "true_tps": 40,
+   "cutoff": 50,
+   "cells": 262
+  },
+  {
+   "true_tps": 45,
+   "cutoff": 50,
+   "cells": 1054
+  },
+  {
+   "true_tps": 55,
+   "cutoff": 50,
+   "cells": 1054
+  },
+  {
+   "true_tps": 60,
+   "cutoff": 50,
+   "cells": 262
+  },
+  {
+   "true_tps": 70,
+   "cutoff": 50,
+   "cells": 64
+  },
+  {
+   "true_tps": 80,
+   "cutoff": 50,
+   "cells": 26
+  }
+ ],
+ "zero_stained_cells_upper_limit": [
+  {
+   "cells": 50,
+   "upper_95": 7.13
+  },
+  {
+   "cells": 100,
+   "upper_95": 3.7
+  },
+  {
+   "cells": 200,
+   "upper_95": 1.88
+  },
+  {
+   "cells": 381,
+   "upper_95": 1.0
+  },
+  {
+   "cells": 400,
+   "upper_95": 0.95
+  },
+  {
+   "cells": 1000,
+   "upper_95": 0.38
+  }
+ ]
+}

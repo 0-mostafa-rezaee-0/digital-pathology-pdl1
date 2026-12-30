@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PD-L1 Counting Desk</title>
+<meta name="description" content="Score PD-L1 three ways from the same cells, and see how many cells it takes to be sure.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>PD-L1 Counting Desk</h1>
+    <p>One set of cells, three scores. Change a cell and watch them move.</p>
+  </div>
+  <p class="notice">Research and teaching demo. Not a medical device, not for diagnosis.</p>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <button role="tab" id="tab-score" aria-controls="panel-score" aria-selected="true">Score a case</button>
+  <button role="tab" id="tab-count" aria-controls="panel-count" aria-selected="false" tabindex="-1">Count like a reader</button>
+  <button role="tab" id="tab-results" aria-controls="panel-results" aria-selected="false" tabindex="-1">What we measured</button>
+  <button role="tab" id="tab-about" aria-controls="panel-about" aria-selected="false" tabindex="-1">Rules and sources</button>
+</nav>
+
+<noscript><p class="fail">This page needs JavaScript.</p></noscript>
+<p id="fail" class="fail" role="alert" hidden></p>
+
+<main>
+  <!-- The viewer is shared by the first two sections. -->
+  <div id="desk" class="desk">
+    <section class="viewer" aria-label="Case image">
+      <div class="row">
+        <label>Case <select id="case"></select></label>
+        <span id="view-choice" class="seg" role="group" aria-label="Look">
+          <button data-view="fluor" aria-pressed="true">Fluorescence</button>
+          <button data-view="brown" aria-pressed="false">As a brown stain</button>
+        </span>
+        <span class="spacer"></span>
+        <button id="try-here" hidden>Let the detector try this picture</button>
+        <button id="open-image">Detect cells in my image</button>
+        <button id="open-table">Load cell table</button>
+        <input id="image-file" type="file" accept="image/png,image/jpeg" hidden>
+        <input id="table-file" type="file" accept=".csv,text/csv" hidden>
+      </div>
+      <p id="case-note" class="muted"></p>
+      <div class="stage">
+        <canvas id="canvas" tabindex="0" role="application" aria-label="Case image with cell marks" aria-describedby="picked"></canvas>
+        <div class="zoom"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">&minus;</button><button id="zoom-fit">Fit</button></div>
+        <p id="busy" class="busy" role="status" hidden></p>
+      </div>
+      <div class="row marks" id="marks">
+        <label><input type="checkbox" data-mark="tumour" checked> <i class="key tumour"></i>Tumour</label>
+        <label><input type="checkbox" data-mark="immune" checked> <i class="key immune"></i>Immune</label>
+        <label><input type="checkbox" data-mark="other"> <i class="key other"></i>Other</label>
+        <label><input type="checkbox" data-mark="negative"> <i class="key hollow"></i>Also unstained</label>
+        <span class="muted">Filled: PD-L1 stained. Ring: unstained.</span>
+      </div>
+      <details id="builder" hidden open>
+        <summary>Build the case</summary>
+        <div class="sliders">
+          <label>Tumour cells <output></output><input type="range" id="b-tumour" min="50" max="3000" step="50" value="1000"></label>
+          <label>Stained tumour cells, % <output></output><input type="range" id="b-tps" min="0" max="100" step="0.5" value="45"></label>
+          <label>Stained immune cells per 100 tumour cells <output></output><input type="range" id="b-immune" min="0" max="80" step="1" value="12"></label>
+          <label>Patchiness <output></output><input type="range" id="b-patchy" min="0" max="100" step="5" value="70"></label>
+        </div>
+      </details>
+    </section>
+
+    <section class="side" id="panel-score" role="tabpanel" aria-labelledby="tab-score">
+      <div class="tiles" aria-live="polite">
+        <div class="tile"><h2>TPS</h2><p class="num" id="tps"></p><p class="muted" id="tps-ci"></p><p class="sum" id="tps-sum"></p></div>
+        <div class="tile"><h2>CPS</h2><p class="num" id="cps"></p><p class="muted" id="cps-ci"></p><p class="sum" id="cps-sum"></p></div>
+        <div class="tile"><h2>IC area</h2><p class="num" id="ic"></p><p class="muted" id="ic-ci"></p><p class="sum" id="ic-sum"></p></div>
+      </div>
+      <p id="split" class="split" hidden></p>
+      <p id="adequate" class="split" hidden></p>
+
+      <h2>Correct a cell</h2>
+      <div class="seg wrap" role="group" aria-label="What a click does" id="tools">
+        <button data-tool="move" aria-pressed="true">Move picture</button>
+        <button data-tool="stain" aria-pressed="false">Flip staining</button>
+        <button data-tool="0" aria-pressed="false">Make tumour</button>
+        <button data-tool="1" aria-pressed="false">Make immune</button>
+        <button data-tool="2" aria-pressed="false">Make other</button>
+      </div>
+      <p id="picked" class="muted" aria-live="polite">Pick a tool, then click a cell. With the picture in focus, N steps to the next cell, S flips its staining, and T, I or O set its type.</p>
+      <div class="row">
+        <button id="undo" disabled>Undo</button><button id="reset" disabled>Undo all</button><button id="save">Save cell table</button>
+        <label id="amb-label"><input type="checkbox" id="ambiguous"> Count unsure cells as stained</label>
+      </div>
+
+      <h2>Where each cut-off lands</h2>
+      <table class="verdicts"><thead><tr><th>Cancer and assay</th><th>Cut-off</th><th>This case</th></tr></thead><tbody id="verdicts"></tbody></table>
+      <p class="muted">These rules were written for one assay and one cancer each. Here they are applied to every case to show what the arithmetic does, not to call a patient positive.</p>
+    </section>
+
+    <section class="side" id="panel-count" role="tabpanel" aria-labelledby="tab-count" hidden>
+      <h2>Count cells a few at a time</h2>
+      <div class="row">
+        <label>Score <select id="c-score"><option value="tps">TPS</option><option value="cps">CPS</option></select></label>
+        <label>Cut-off <select id="c-cut"><option>1</option><option>10</option><option>50</option></select></label>
+      </div>
+      <fieldset id="c-plan"><legend>Which cells</legend>
+        <label><input type="radio" name="plan" value="patch" checked> One spot, moving outward</label>
+        <label><input type="radio" name="plan" value="patches"> Five spots in turn</label>
+        <label><input type="radio" name="plan" value="random"> Scattered over the whole field</label>
+      </fieldset>
+      <div class="row"><button id="c-ten" class="main">Count 10 tumour cells</button><button id="c-hundred">Count 100</button><button id="c-again">Start at another place</button></div>
+      <p id="c-say" class="say" aria-live="polite"></p>
+      <div id="c-chart" class="chart"></div>
+      <label class="check"><input type="checkbox" id="c-true" > Show the score of the whole field</label>
+
+      <h2>How many cells would settle it?</h2>
+      <div class="sliders">
+        <label>Real TPS, % <output></output><input type="range" id="n-true" min="0" max="100" step="0.5" value="3"></label>
+        <label>Cut-off, % <output></output><input type="range" id="n-cut" min="1" max="50" step="49" value="1"></label>
+        <label>Design effect (1 means cells are independent) <output></output><input type="range" id="n-deff" min="1" max="40" step="1" value="1"></label>
+      </div>
+      <p id="n-say" class="say" aria-live="polite"></p>
+      <p class="muted" id="n-note"></p>
+    </section>
+  </div>
+
+  <section id="panel-results" role="tabpanel" aria-labelledby="tab-results" class="page" hidden></section>
+
+  <section id="panel-about" role="tabpanel" aria-labelledby="tab-about" class="page text" hidden>
+    <h2>The three scores</h2>
+    <p><strong>TPS</strong>, tumour proportion score: stained tumour cells divided by all living tumour cells, times 100. Immune cells play no part.</p>
+    <p><strong>CPS</strong>, combined positive score: stained tumour cells, lymphocytes and macrophages divided by all living tumour cells, times 100. The immune cells join the top of the fraction and not the bottom, so CPS can pass 100 and is capped there. It is not a percentage.</p>
+    <p><strong>IC</strong>, immune cell score of the SP142 assay: how much of the tumour area is covered by stained immune cells, in percent. It is an area, not a count. The area here is the summed area of all outlined cells, which leaves out the ground between them, so our IC is only a stand-in.</p>
+    <p>A tumour cell counts as stained when part or all of its membrane is stained at any strength. The 22C3 manuals ask for at least 100 living tumour cells.</p>
+    <h2>What the cases are</h2>
+    <p><strong>Fields A to D</strong> are multiplex fluorescence images of bowel and pancreas tissue. Separate dyes mark keratin, immune cells and PD-L1, and experts checked every call. Keratin marks epithelium, so normal gland cells may be among the "tumour" cells. Immune here means marked by one of four immune dyes. Neither panel stains macrophages by themselves, so CPS is likely too low.</p>
+    <p><strong>Cases E to G</strong> are ordinary brown-stain images of lung cancer. Their labels separate stained tumour, unstained tumour and everything else. Nobody marked stained immune cells, so CPS starts as a lower limit. Mark some immune cells yourself and see it rise.</p>
+    <p><strong>Build a case</strong> is computer made and stands for no tissue at all.</p>
+    <h2>The detector</h2>
+    <p>The button "Detect cells in my image" runs a small neural network inside this page. Your picture is not uploaded. It expects a PD-L1 brown stain at 0.5 micrometres per pixel. How well it does is under "What we measured": useful for practice, not good enough to score a patient.</p>
+    <h2>Sources</h2>
+    <ul id="sources"></ul>
+    <h2>Images and licences</h2>
+    <p>Fields A to D: Pan-Multiplex (Pan-M) dataset, Rumberger and colleagues, <a href="https://huggingface.co/datasets/JLrumberger/Pan-Multiplex">Hugging Face</a>, CC BY-SA 4.0. Three channels were joined and halved in size.</p>
+    <p>Cases E to G, and the training data of the detector: IGNITE data toolkit, van Eekelen, Spronck and colleagues, <a href="https://zenodo.org/records/17735903">Zenodo</a>, CC BY-NC-SA 4.0. Not for commercial use.</p>
+  </section>
+</main>
+</body>
+</html>
